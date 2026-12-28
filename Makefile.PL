@@ -25,14 +25,14 @@ WriteMakefile(
         'meta-spec' => { version => 2 },
         resources   => {
             repository => {
-                web  => 'https://github.com/bakers/perl-Math-Random-Biski64',
-                url  => 'https://github.com/bakers/perl-Math-Random-Biski64.git',
+                web  => 'https://github.com/scottchiefbaker/perl-Math-Random-Biski64',
+                url  => 'https://github.com/scottchiefbaker/perl-Math-Random-Biski64.git',
                 type => 'git',
             },
             bugtracker => {
-                web => 'https://github.com/bakers/perl-Math-Random-Biski64/issues',
+                web => 'https://github.com/scottchiefbaker/perl-Math-Random-Biski64/issues',
             },
-            homepage   => 'https://github.com/bakers/perl-Math-Random-Biski64',
+            homepage   => 'https://github.com/scottchiefbaker/perl-Math-Random-Biski64',
         },
         optional_features => {
             'Windows' => {
